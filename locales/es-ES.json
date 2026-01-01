@@ -1,0 +1,350 @@
+{
+  "meta": {
+    "title": "Construtivo Pós - Gestión Completa de Post-Obra para Construcción",
+    "description": "Sistema completo de gestión de post-obra. Inspecciones de entrega, mantenimiento, ocurrencias y más. Digitalice sus procesos y ahorre tiempo, organización y profesionalismo."
+  },
+  "header": {
+    "nav": {
+      "home": "Inicio",
+      "features": "Funcionalidades",
+      "pricing": "Precios",
+      "about": "Acerca",
+      "contact": "Contacto"
+    },
+    "cta": "Prueba Gratis"
+  },
+  "hero": {
+    "headline": "Gestión Completa de Post-Obra para Construcción",
+    "subheadline": "Sistema completo para gestionar inspecciones de entrega, mantenimiento, ocurrencias y más. Digitalice sus procesos y ahorre tiempo, organización y profesionalismo.",
+    "ctaPrimary": "Comenzar Gratis",
+    "ctaSecondary": "Ver Demostración",
+    "trust": {
+      "noCard": "Sin necesidad de tarjeta de crédito",
+      "support": "Soporte en portugués",
+      "cancel": "Cancelación en cualquier momento"
+    }
+  },
+  "problems": {
+    "title": "Problemas que Conoce Bien",
+    "items": [
+      {
+        "title": "Las inspecciones en papel se pierden fácilmente",
+        "description": "Los documentos físicos pueden extraviarse, dañarse o desorganizarse."
+      },
+      {
+        "title": "Tiempo perdido creando informes manualmente",
+        "description": "Horas gastadas formateando hojas de cálculo y creando documentos desde cero."
+      },
+      {
+        "title": "Falta de estandarización entre equipos",
+        "description": "Cada persona lo hace a su manera, dificultando el control y estandarización."
+      },
+      {
+        "title": "Riesgos legales por documentación inadecuada",
+        "description": "La documentación incompleta puede generar problemas legales y pérdidas."
+      }
+    ]
+  },
+  "solution": {
+    "title": "Cómo Funciona Construtivo Pós",
+    "steps": [
+      {
+        "title": "Cree su inspección en minutos",
+        "description": "Interfaz intuitiva para crear inspecciones rápidamente."
+      },
+      {
+        "title": "Use lista de verificación inteligente por ambiente",
+        "description": "Listas de verificación personalizables que aceleran el proceso de inspección."
+      },
+      {
+        "title": "Capture fotos y notas directamente en el sistema",
+        "description": "Todo en un solo lugar, sin necesidad de múltiples herramientas."
+      },
+      {
+        "title": "Genere informes profesionales en PDF automáticamente",
+        "description": "Documentos listos para imprimir en segundos."
+      },
+      {
+        "title": "Comparta con el cliente y obtenga firma digital",
+        "description": "Firma digital directamente en el dispositivo, sin necesidad de impresión."
+      }
+    ]
+  },
+  "features": {
+    "title": "Funcionalidades Completas",
+    "subtitle": "Todo lo que necesita para una gestión profesional",
+    "items": [
+      {
+        "title": "Inspecciones de Entrega de Obras",
+        "description": "Gestione inspecciones de entrega de obras con lista de verificación personalizable, fotos e informes profesionales."
+      },
+      {
+        "title": "Lista de Verificación Personalizable",
+        "description": "Cree listas de verificación por ambiente, guarde plantillas y acelere sus inspecciones."
+      },
+      {
+        "title": "Informes y Documentos Profesionales",
+        "description": "Genere PDFs profesionales automáticamente con el logo de su empresa."
+      },
+      {
+        "title": "Firma Digital",
+        "description": "Capture firmas digitalmente en tablet o smartphone."
+      },
+      {
+        "title": "Gestión de Entregas de Llaves",
+        "description": "Términos personalizables y control completo de entregas."
+      },
+      {
+        "title": "Control de Mantenimiento",
+        "description": "Registre y rastree ocurrencias y solicitudes de mantenimiento."
+      },
+      {
+        "title": "Multi-usuario y Permisos",
+        "description": "Gestione su equipo con permisos granulares por función."
+      },
+      {
+        "title": "100% Móvil y Responsivo",
+        "description": "Use en smartphone, tablet o computadora - funcionalidad completa."
+      }
+    ]
+  },
+  "videoDemo": {
+    "title": "Vea Construtivo Pós en Acción",
+    "subtitle": "Descubra cómo transformar su gestión de post-obra en minutos"
+  },
+  "benefits": {
+    "title": "Beneficios que Marcan la Diferencia",
+    "items": [
+      {
+        "title": "Ahorre 70% del tiempo en documentación",
+        "description": "Automatice procesos y enfóquese en lo que realmente importa."
+      },
+      {
+        "title": "Elimine retrabajo y hojas de cálculo Excel",
+        "description": "Todo centralizado en un sistema integrado."
+      },
+      {
+        "title": "Profesionalice su comunicación con clientes",
+        "description": "Documentos e informes con identidad visual de su empresa."
+      },
+      {
+        "title": "Reduzca riesgos legales con documentación completa",
+        "description": "Toda la información organizada y accesible cuando sea necesario."
+      },
+      {
+        "title": "Aumente la satisfacción del cliente",
+        "description": "Proceso más rápido, transparente y profesional."
+      },
+      {
+        "title": "Centralice toda la información en un solo lugar",
+        "description": "Acceso rápido a historiales, documentos e informes."
+      }
+    ]
+  },
+  "detailedFeatures": {
+    "title": "Funcionalidades en Detalle",
+    "sections": [
+      {
+        "title": "Inspecciones de Entrega",
+        "description": "Gestione inspecciones de entrega de obras con facilidad. Todo en un solo lugar: datos del cliente, lista de verificación, fotos, observaciones. Interfaz intuitiva que acelera su trabajo diario.",
+        "highlight": "Inspecciones de entrega completas y organizadas"
+      },
+      {
+        "title": "Informes Profesionales Automáticos",
+        "description": "Genere informes listos para imprimir en segundos. Personalice con logo de la empresa y mantenga identidad visual profesional.",
+        "highlight": "Genere informes listos para imprimir en segundos"
+      },
+      {
+        "title": "Gestión Mobile-First",
+        "description": "Funciona perfectamente en la obra. Úselo en campo, sincronización automática, todo siempre actualizado.",
+        "highlight": "Funciona perfectamente en la obra"
+      },
+      {
+        "title": "Integración y Colaboración",
+        "description": "Su equipo siempre en la misma página. Trabaje en equipo, comparta con clientes, control de acceso granular.",
+        "highlight": "Su equipo siempre en la misma página"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Lo que Dicen Nuestros Clientes",
+    "subtitle": "Constructoras que confían en Construtivo Pós"
+  },
+  "comparison": {
+    "title": "Compare: Tradicional vs. Construtivo Pós",
+    "traditional": "Método Tradicional",
+    "ourSolution": "Construtivo Pós",
+    "rows": [
+      {
+        "feature": "Documentación",
+        "traditional": "Hojas de Cálculo Excel / Papel",
+        "ourSolution": "Sistema digital integrado"
+      },
+      {
+        "feature": "Fotos",
+        "traditional": "Cámara separada, luego transferir",
+        "ourSolution": "Captura directo en app"
+      },
+      {
+        "feature": "Informes",
+        "traditional": "Crear manualmente (horas)",
+        "ourSolution": "Generación automática (segundos)"
+      },
+      {
+        "feature": "Compartir",
+        "traditional": "Email con archivos grandes",
+        "ourSolution": "Enlace seguro compartible"
+      },
+      {
+        "feature": "Firma",
+        "traditional": "Impresión + digitalización",
+        "ourSolution": "Digital directo en dispositivo"
+      },
+      {
+        "feature": "Acceso",
+        "traditional": "Solo en oficina",
+        "ourSolution": "Cualquier lugar, cualquier hora"
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Planes que Crecen Contigo",
+    "subtitle": "Elija el plan ideal para su empresa",
+    "popular": "MÁS POPULAR",
+    "trial": "Prueba gratuita de 14 días",
+    "contactSales": "Contactar Ventas",
+    "plans": [
+      {
+        "id": "starter",
+        "name": "Starter",
+        "price": "€45",
+        "period": "/mes",
+        "description": "Ideal para comenzar",
+        "features": [
+          "Hasta 50 inspecciones/mes",
+          "Lista de verificación básica",
+          "Informes en PDF",
+          "1 usuario",
+          "Soporte por email"
+        ],
+        "cta": "Comenzar Gratis"
+      },
+      {
+        "id": "professional",
+        "name": "Professional",
+        "price": "€119",
+        "period": "/mes",
+        "description": "Para empresas en crecimiento",
+        "features": [
+          "Inspecciones ilimitadas",
+          "Lista de verificación personalizable",
+          "Firma digital",
+          "Hasta 5 usuarios",
+          "Soporte prioritario",
+          "Multi-obra"
+        ],
+        "cta": "Comenzar Ahora",
+        "popular": true
+      },
+      {
+        "id": "enterprise",
+        "name": "Enterprise",
+        "price": "Consulte",
+        "period": "",
+        "description": "Para grandes constructoras",
+        "features": [
+          "Todo del Professional",
+          "Usuarios ilimitados",
+          "Soporte dedicado",
+          "Personalizaciones",
+          "Capacitación del equipo",
+          "SLA garantizado"
+        ],
+        "cta": "Contactar Ventas"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "items": [
+      {
+        "question": "¿El sistema funciona sin conexión?",
+        "answer": "Sí, Construtivo Pós funciona sin conexión. Puede realizar inspecciones incluso sin internet y los datos se sincronizarán automáticamente cuando haya conexión."
+      },
+      {
+        "question": "¿Necesito instalar algo en la computadora?",
+        "answer": "No, Construtivo Pós es 100% web-based. Funciona directamente en el navegador, sin necesidad de instalación. También funciona perfectamente en smartphones y tablets."
+      },
+      {
+        "question": "¿Cómo funciona la seguridad de los datos?",
+        "answer": "Utilizamos cifrado de extremo a extremo, Row Level Security (RLS) y seguimos todas las directrices de LGPD. Cada empresa tiene aislamiento total de datos."
+      },
+      {
+        "question": "¿Puedo personalizar los informes y términos?",
+        "answer": "Sí, puede personalizar informes, términos de entrega de llaves y listas de verificación con logo de la empresa e información específica."
+      },
+      {
+        "question": "¿Existe límite de usuarios por empresa?",
+        "answer": "Depende del plan. El plan Starter permite 1 usuario, Professional hasta 5 usuarios, y Enterprise usuarios ilimitados."
+      },
+      {
+        "question": "¿Qué pasa con mis datos si cancelo?",
+        "answer": "Puede exportar todos sus datos en cualquier momento. Después de la cancelación, mantenemos los datos por 30 días por si desea reactivar."
+      },
+      {
+        "question": "¿Ofrecen capacitación para el equipo?",
+        "answer": "Sí, ofrecemos materiales de capacitación y soporte. En el plan Enterprise, incluimos capacitación dedicada para el equipo."
+      },
+      {
+        "question": "¿Se integra con otros sistemas que uso?",
+        "answer": "Actualmente estamos trabajando en integraciones. Contáctenos para discutir sus necesidades específicas."
+      },
+      {
+        "question": "¿Cómo funciona la firma digital?",
+        "answer": "La firma digital funciona directamente en el dispositivo (tablet o smartphone). El cliente firma en la pantalla y el documento se guarda automáticamente."
+      },
+      {
+        "question": "¿Necesito tarjeta de crédito para probar?",
+        "answer": "No, la prueba gratuita de 14 días no exige tarjeta de crédito. Puede probar todas las funcionalidades sin compromiso."
+      }
+    ]
+  },
+  "finalCTA": {
+    "title": "¿Listo para transformar su gestión de post-obra?",
+    "subtitle": "Únase a constructoras que ya están usando Construtivo Pós",
+    "ctaPrimary": "Comenzar Prueba Gratis Ahora",
+    "ctaSecondary": "Programar Demostración",
+    "guarantee": "Sin compromiso • Cancelación en cualquier momento"
+  },
+  "footer": {
+    "links": {
+      "product": {
+        "title": "Producto",
+        "items": ["Funcionalidades", "Precios", "Seguridad", "Actualizaciones"]
+      },
+      "company": {
+        "title": "Empresa",
+        "items": ["Acerca", "Blog", "Carreras", "Contacto"]
+      },
+      "legal": {
+        "title": "Legal",
+        "items": ["Términos de Uso", "Política de Privacidad", "LGPD", "Cookies"]
+      },
+      "support": {
+        "title": "Soporte",
+        "items": ["Centro de Ayuda", "Documentación", "Soporte", "Estado"]
+      }
+    },
+    "social": {
+      "title": "Redes Sociales",
+      "linkedin": "LinkedIn",
+      "instagram": "Instagram",
+      "youtube": "YouTube",
+      "facebook": "Facebook"
+    },
+    "copyright": "© 2024 Construtivo Pós. Todos los derechos reservados.",
+    "madeWith": "Hecho con",
+    "in": "en Brasil"
+  }
+}
+

@@ -1,0 +1,350 @@
+{
+  "meta": {
+    "title": "Construtivo Pós - Complete Post-Construction Management for Construction",
+    "description": "Complete post-construction management system. Delivery inspections, maintenance, occurrences and more. Digitize your processes and save time, organization and professionalism."
+  },
+  "header": {
+    "nav": {
+      "home": "Home",
+      "features": "Features",
+      "pricing": "Pricing",
+      "about": "About",
+      "contact": "Contact"
+    },
+    "cta": "Free Trial"
+  },
+  "hero": {
+    "headline": "Complete Post-Construction Management for Construction",
+    "subheadline": "Complete system to manage delivery inspections, maintenance, occurrences and more. Digitize your processes and save time, organization and professionalism.",
+    "ctaPrimary": "Start Free",
+    "ctaSecondary": "Watch Demo",
+    "trust": {
+      "noCard": "No credit card required",
+      "support": "Portuguese support",
+      "cancel": "Cancel anytime"
+    }
+  },
+  "problems": {
+    "title": "Problems You Know Well",
+    "items": [
+      {
+        "title": "Paper inspections are easily lost",
+        "description": "Physical documents can be misplaced, damaged or disorganized."
+      },
+      {
+        "title": "Time wasted creating reports manually",
+        "description": "Hours spent formatting spreadsheets and creating documents from scratch."
+      },
+      {
+        "title": "Lack of standardization between teams",
+        "description": "Everyone does it their own way, making control and standardization difficult."
+      },
+      {
+        "title": "Legal risks from inadequate documentation",
+        "description": "Incomplete documentation can lead to legal problems and losses."
+      }
+    ]
+  },
+  "solution": {
+    "title": "How Construtivo Pós Works",
+    "steps": [
+      {
+        "title": "Create your inspection in minutes",
+        "description": "Intuitive interface to create inspections quickly."
+      },
+      {
+        "title": "Use smart checklist by environment",
+        "description": "Customizable checklists that speed up the inspection process."
+      },
+      {
+        "title": "Capture photos and notes directly in the system",
+        "description": "Everything in one place, without needing multiple tools."
+      },
+      {
+        "title": "Generate professional PDF reports automatically",
+        "description": "Documents ready to print in seconds."
+      },
+      {
+        "title": "Share with client and get digital signature",
+        "description": "Digital signature directly on the device, no printing needed."
+      }
+    ]
+  },
+  "features": {
+    "title": "Complete Features",
+    "subtitle": "Everything you need for professional management",
+    "items": [
+      {
+        "title": "Delivery Inspections",
+        "description": "Manage delivery inspections with customizable checklist, photos and professional reports."
+      },
+      {
+        "title": "Customizable Checklist",
+        "description": "Create checklists by environment, save templates and speed up your inspections."
+      },
+      {
+        "title": "Professional Reports and Documents",
+        "description": "Generate professional PDFs automatically with your company logo."
+      },
+      {
+        "title": "Digital Signature",
+        "description": "Capture signatures digitally on tablet or smartphone."
+      },
+      {
+        "title": "Key Delivery Management",
+        "description": "Customizable terms and complete delivery control."
+      },
+      {
+        "title": "Maintenance Control",
+        "description": "Record and track occurrences and maintenance requests."
+      },
+      {
+        "title": "Multi-user and Permissions",
+        "description": "Manage your team with granular permissions by role."
+      },
+      {
+        "title": "100% Mobile and Responsive",
+        "description": "Use on smartphone, tablet or computer - full functionality."
+      }
+    ]
+  },
+  "videoDemo": {
+    "title": "See Construtivo Pós in Action",
+    "subtitle": "Discover how to transform your post-construction management in minutes"
+  },
+  "benefits": {
+    "title": "Benefits That Make a Difference",
+    "items": [
+      {
+        "title": "Save 70% of time on documentation",
+        "description": "Automate processes and focus on what really matters."
+      },
+      {
+        "title": "Eliminate rework and Excel spreadsheets",
+        "description": "Everything centralized in an integrated system."
+      },
+      {
+        "title": "Professionalize your communication with clients",
+        "description": "Documents and reports with your company's visual identity."
+      },
+      {
+        "title": "Reduce legal risks with complete documentation",
+        "description": "All information organized and accessible when needed."
+      },
+      {
+        "title": "Increase customer satisfaction",
+        "description": "Faster, more transparent and professional process."
+      },
+      {
+        "title": "Centralize all information in one place",
+        "description": "Quick access to history, documents and reports."
+      }
+    ]
+  },
+  "detailedFeatures": {
+    "title": "Features in Detail",
+    "sections": [
+      {
+        "title": "Delivery Inspections",
+        "description": "Manage delivery inspections with ease. Everything in one place: client data, checklist, photos, notes. Intuitive interface that speeds up your daily work.",
+        "highlight": "Complete and organized delivery inspections"
+      },
+      {
+        "title": "Automatic Professional Reports",
+        "description": "Generate reports ready to print in seconds. Customize with company logo and maintain professional visual identity.",
+        "highlight": "Generate reports ready to print in seconds"
+      },
+      {
+        "title": "Mobile-First Management",
+        "description": "Works perfectly on the construction site. Use in the field, automatic synchronization, everything always up to date.",
+        "highlight": "Works perfectly on the construction site"
+      },
+      {
+        "title": "Integration and Collaboration",
+        "description": "Your team always on the same page. Work as a team, share with clients, granular access control.",
+        "highlight": "Your team always on the same page"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Construction companies that trust Construtivo Pós"
+  },
+  "comparison": {
+    "title": "Compare: Traditional vs. Construtivo Pós",
+    "traditional": "Traditional Method",
+    "ourSolution": "Construtivo Pós",
+    "rows": [
+      {
+        "feature": "Documentation",
+        "traditional": "Excel Spreadsheets / Paper",
+        "ourSolution": "Integrated digital system"
+      },
+      {
+        "feature": "Photos",
+        "traditional": "Separate camera, then transfer",
+        "ourSolution": "Capture directly in app"
+      },
+      {
+        "feature": "Reports",
+        "traditional": "Create manually (hours)",
+        "ourSolution": "Automatic generation (seconds)"
+      },
+      {
+        "feature": "Sharing",
+        "traditional": "Email with large attachments",
+        "ourSolution": "Secure shareable link"
+      },
+      {
+        "feature": "Signature",
+        "traditional": "Print + digitization",
+        "ourSolution": "Digital directly on device"
+      },
+      {
+        "feature": "Access",
+        "traditional": "Only in office",
+        "ourSolution": "Anywhere, anytime"
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Plans That Grow With You",
+    "subtitle": "Choose the ideal plan for your company",
+    "popular": "MOST POPULAR",
+    "trial": "14-day free trial",
+    "contactSales": "Contact Sales",
+    "plans": [
+      {
+        "id": "starter",
+        "name": "Starter",
+        "price": "$49",
+        "period": "/month",
+        "description": "Ideal to get started",
+        "features": [
+          "Up to 50 inspections/month",
+          "Basic checklist",
+          "PDF reports",
+          "1 user",
+          "Email support"
+        ],
+        "cta": "Start Free"
+      },
+      {
+        "id": "professional",
+        "name": "Professional",
+        "price": "$129",
+        "period": "/month",
+        "description": "For growing companies",
+        "features": [
+          "Unlimited inspections",
+          "Customizable checklist",
+          "Digital signature",
+          "Up to 5 users",
+          "Priority support",
+          "Multi-project"
+        ],
+        "cta": "Start Now",
+        "popular": true
+      },
+      {
+        "id": "enterprise",
+        "name": "Enterprise",
+        "price": "Contact us",
+        "period": "",
+        "description": "For large construction companies",
+        "features": [
+          "Everything in Professional",
+          "Unlimited users",
+          "Dedicated support",
+          "Customizations",
+          "Team training",
+          "Guaranteed SLA"
+        ],
+        "cta": "Contact Sales"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "Does the system work offline?",
+        "answer": "Yes, Construtivo Pós works offline. You can perform inspections even without internet and data will be automatically synchronized when there is a connection."
+      },
+      {
+        "question": "Do I need to install anything on the computer?",
+        "answer": "No, Construtivo Pós is 100% web-based. It works directly in the browser, no installation required. It also works perfectly on smartphones and tablets."
+      },
+      {
+        "question": "How does data security work?",
+        "answer": "We use end-to-end encryption, Row Level Security (RLS) and follow all LGPD guidelines. Each company has total data isolation."
+      },
+      {
+        "question": "Can I customize reports and terms?",
+        "answer": "Yes, you can customize reports, key delivery terms and checklists with company logo and specific information."
+      },
+      {
+        "question": "Is there a user limit per company?",
+        "answer": "Depends on the plan. The Starter plan allows 1 user, Professional up to 5 users, and Enterprise unlimited users."
+      },
+      {
+        "question": "What happens to my data if I cancel?",
+        "answer": "You can export all your data at any time. After cancellation, we keep data for 30 days in case you want to reactivate."
+      },
+      {
+        "question": "Do you offer training for the team?",
+        "answer": "Yes, we offer training materials and support. In the Enterprise plan, we include dedicated training for the team."
+      },
+      {
+        "question": "Does it integrate with other systems I use?",
+        "answer": "We are currently working on integrations. Contact us to discuss your specific needs."
+      },
+      {
+        "question": "How does digital signature work?",
+        "answer": "Digital signature works directly on the device (tablet or smartphone). The client signs on the screen and the document is saved automatically."
+      },
+      {
+        "question": "Do I need a credit card to try?",
+        "answer": "No, the 14-day free trial does not require a credit card. You can try all features without commitment."
+      }
+    ]
+  },
+  "finalCTA": {
+    "title": "Ready to transform your post-construction management?",
+    "subtitle": "Join construction companies already using Construtivo Pós",
+    "ctaPrimary": "Start Free Trial Now",
+    "ctaSecondary": "Schedule Demo",
+    "guarantee": "No commitment • Cancel anytime"
+  },
+  "footer": {
+    "links": {
+      "product": {
+        "title": "Product",
+        "items": ["Features", "Pricing", "Security", "Updates"]
+      },
+      "company": {
+        "title": "Company",
+        "items": ["About", "Blog", "Careers", "Contact"]
+      },
+      "legal": {
+        "title": "Legal",
+        "items": ["Terms of Use", "Privacy Policy", "LGPD", "Cookies"]
+      },
+      "support": {
+        "title": "Support",
+        "items": ["Help Center", "Documentation", "Support", "Status"]
+      }
+    },
+    "social": {
+      "title": "Social Media",
+      "linkedin": "LinkedIn",
+      "instagram": "Instagram",
+      "youtube": "YouTube",
+      "facebook": "Facebook"
+    },
+    "copyright": "© 2024 Construtivo Pós. All rights reserved.",
+    "madeWith": "Made with",
+    "in": "in Brazil"
+  }
+}
+
