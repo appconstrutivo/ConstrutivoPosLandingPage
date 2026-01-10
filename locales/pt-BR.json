@@ -264,59 +264,131 @@
     ]
   },
   "pricing": {
-    "title": "Planos que Crescem com Você",
-    "subtitle": "Escolha o plano ideal para sua empresa",
+    "title": "Planos por Quantidade de Obras",
+    "subtitle": "Escolha o plano ideal baseado na quantidade de obras que você gerencia",
     "popular": "MAIS POPULAR",
     "trial": "Teste grátis por 14 dias",
     "contactSales": "Falar com Vendas",
     "plans": [
       {
-        "id": "starter",
-        "name": "Starter",
-        "price": "R$ 199",
+        "id": "one-works",
+        "name": "1 Obra",
+        "price": "R$ 75",
         "period": "/mês",
-        "description": "Ideal para começar",
+        "description": "Ideal para começar com uma obra",
         "features": [
-          "Até 50 vistorias/mês",
-          "Checklist básico",
-          "Laudos em PDF",
-          "1 usuário",
-          "Suporte por email"
-        ],
-        "cta": "Começar Grátis"
-      },
-      {
-        "id": "professional",
-        "name": "Professional",
-        "price": "R$ 499",
-        "period": "/mês",
-        "description": "Para empresas em crescimento",
-        "features": [
+          "1 obra ativa",
           "Vistorias ilimitadas",
           "Checklist customizável",
+          "Laudos em PDF profissionais",
           "Assinatura digital",
+          "Controle de manutenções e ocorrências",
+          "Links únicos para moradores",
+          "Até 3 usuários",
+          "Suporte por email",
+          "Gestão de entregas de chaves"
+        ],
+        "cta": "Começar Agora"
+      },
+      {
+        "id": "two-works",
+        "name": "2 Obras",
+        "price": "R$ 150",
+        "period": "/mês",
+        "description": "Para quem gerencia mais de 1 obra",
+        "features": [
+          "2 obras ativas",
+          "Tudo do plano 1 Obra",
+          "Fotos nas ocorrências de manutenção",
+          "Gestão de 2 obras isoladas",
+          "Configurações independentes por obra",
           "Até 5 usuários",
           "Suporte prioritário",
-          "Multi-obra"
+          "Relatórios consolidados",
+          "Dashboard avançado"
+        ],
+        "cta": "Começar Agora"
+      },
+      {
+        "id": "three-works",
+        "name": "3 Obras",
+        "price": "R$ 250",
+        "period": "/mês",
+        "description": "Para construtoras com múltiplas obras simultâneas",
+        "features": [
+          "3 obras",
+          "Tudo do plano 2 Obras",
+          "Usuários ilimitados",
+          "Suporte personalizado dedicado",
+          "Treinamento da equipe incluso",
+          "Customizações avançadas",
+          "SLA garantido",
+          "Integrações personalizadas",
+          "Gerente de conta dedicado",
+          "Relatórios executivos personalizados"
+        ],
+        "cta": "Começar Agora"
+      },
+      {
+        "id": "four-works",
+        "name": "4 Obras",
+        "price": "R$ 300",
+        "period": "/mês",
+        "description": "Para construtoras com múltiplas obras simultâneas",
+        "features": [
+          "4 obras",
+          "Tudo do plano 3 Obras",
+          "Usuários ilimitados",
+          "Suporte personalizado dedicado",
+          "Treinamento da equipe incluso",
+          "Customizações avançadas",
+          "SLA garantido",
+          "Integrações personalizadas",
+          "Gerente de conta dedicado",
+          "Relatórios executivos personalizados"
         ],
         "cta": "Começar Agora",
         "popular": true
       },
       {
-        "id": "enterprise",
-        "name": "Enterprise",
-        "price": "Sob consulta",
-        "period": "",
-        "description": "Para grandes construtoras",
+        "id": "five-works",
+        "name": "5 Obras",
+        "price": "R$ 375",
+        "period": "/mês",
+        "description": "Para construtoras com múltiplas obras simultâneas",
         "features": [
-          "Tudo do Professional",
+          "5 obras",
+          "Tudo do plano 4 Obras",
           "Usuários ilimitados",
-          "Suporte dedicado",
-          "Customizações",
-          "Treinamento da equipe",
-          "SLA garantido"
+          "Suporte personalizado dedicado",
+          "Treinamento da equipe incluso",
+          "Customizações avançadas",
+          "SLA garantido",
+          "Integrações personalizadas",
+          "Gerente de conta dedicado",
+          "Relatórios executivos personalizados"
         ],
-        "cta": "Falar com Vendas"
+        "cta": "Começar Agora"
+      },
+      {
+        "id": "six-works",
+        "name": "6 Obras",
+        "price": "R$ 450",
+        "period": "/mês",
+        "description": "Para construtoras com múltiplas obras simultâneas",
+        "features": [
+          "6 obras",
+          "Tudo do plano 5 Obras",
+          "Usuários ilimitados",
+          "Suporte personalizado dedicado",
+          "Treinamento da equipe incluso",
+          "Customizações avançadas",
+          "SLA garantido",
+          "Integrações personalizadas",
+          "Gerente de conta dedicado",
+          "Relatórios executivos personalizados"
+        ],
+        "cta": "Começar Agora"
       }
     ]
   },
