@@ -21,7 +21,7 @@ Este documento descreve o fluxo completo desde o clique no botão "Começar Agor
 ## 🎯 Fluxo Detalhado Passo a Passo
 
 ### **Etapa 1: Clique no Botão "Começar Agora"**
-**Local:** Landing Page (`http://localhost:3001`)
+**Local:** Landing Page Pública (ex: `https://construtivo-pos-landing.vercel.app`)
 
 **Ação do Usuário:**
 - Clica no botão "Começar Agora" de um plano específico
@@ -53,7 +53,7 @@ Este documento descreve o fluxo completo desde o clique no botão "Começar Agor
 ---
 
 ### **Etapa 3: Callback na Landing Page**
-**Local:** Landing Page (`http://localhost:3001/payment/success`)
+**Local:** Landing Page Pública (`https://[URL-LANDING]/payment/success`)
 
 **Ação do Sistema (Landing Page):**
 1. Recupera dados do `localStorage`:
@@ -65,16 +65,21 @@ Este documento descreve o fluxo completo desde o clique no botão "Começar Agor
    - `status` (status do pagamento)
 3. Valida que o pagamento foi aprovado
 4. Prepara URL de redirecionamento para o sistema principal
-5. Redireciona para: `http://localhost:3006/criar-conta?[parâmetros]`
+5. Redireciona para: `https://construtivopos.vercel.app/criar-conta?[parâmetros]`
 
 ---
 
 ### **Etapa 4: Redirecionamento para Sistema Principal**
-**Local:** Sistema Principal (`http://localhost:3006/criar-conta`)
+**Local:** Sistema Principal (`https://construtivopos.vercel.app/criar-conta`)
 
-**URL de Redirecionamento:**
+**URL de Redirecionamento (Produção):**
 ```
-http://localhost:3006/criar-conta?transaction_id=XXXXX&plan_id=one-works&quantidade_obras=1&email=cliente@email.com&test_mode=true
+https://construtivopos.vercel.app/criar-conta?transaction_id=XXXXX&plan_id=one-works&quantidade_obras=1&email=cliente@email.com
+```
+
+**URL de Redirecionamento (Desenvolvimento Local):**
+```
+http://localhost:3006/criar-conta?transaction_id=TEST_XXXXX&plan_id=one-works&quantidade_obras=1&email=cliente@email.com&test_mode=true
 ```
 
 **Parâmetros Enviados:**
@@ -350,13 +355,16 @@ Ação: Validar transação, se inválida, mostrar erro e não permitir criaçã
 ## 🔗 URLs e Endpoints
 
 ### **Landing Page**
+- **Produção:** `https://[URL-LANDING]` (substituir pela URL real)
+- **Página de Sucesso:** `https://[URL-LANDING]/payment/success`
+- **Página de Teste:** `https://[URL-LANDING]/payment/test`
 - **Desenvolvimento:** `http://localhost:3001`
-- **Página de Sucesso:** `http://localhost:3001/payment/success`
-- **Página de Teste:** `http://localhost:3001/payment/test`
 
 ### **Sistema Principal**
+- **Produção:** `https://construtivopos.vercel.app/`
+- **Rota de Criação (Produção):** `https://construtivopos.vercel.app/criar-conta`
 - **Desenvolvimento:** `http://localhost:3006`
-- **Rota de Criação:** `http://localhost:3006/criar-conta`
+- **Rota de Criação (Desenvolvimento):** `http://localhost:3006/criar-conta`
 
 ### **Cakto**
 - **Dashboard:** `https://app.cakto.com.br`
