@@ -11,16 +11,14 @@
       "about": "Sobre",
       "contact": "Contato"
     },
-    "cta": "Teste Grátis"
+    "cta": "Começar Agora"
   },
   "hero": {
     "headline": "Gestão Completa de Pós Obra para Construção Civil",
     "subheadline": "Sistema completo para gerenciar vistorias de entrega, manutenções, ocorrências e muito mais. Digitalize seus processos e ganhe tempo, organização e profissionalismo.",
-    "ctaPrimary": "Começar Grátis",
+    "ctaPrimary": "Começar Agora",
     "ctaSecondary": "Ver Demonstração",
     "trust": {
-      "noCard": "Sem necessidade de cartão de crédito",
-      "support": "Suporte em português",
       "cancel": "Cancelamento a qualquer momento"
     }
   },
@@ -267,7 +265,6 @@
     "title": "Planos por Quantidade de Obras",
     "subtitle": "Escolha o plano ideal baseado na quantidade de obras que você gerencia",
     "popular": "MAIS POPULAR",
-    "trial": "Teste grátis por 14 dias",
     "contactSales": "Falar com Vendas",
     "plans": [
       {
@@ -396,10 +393,6 @@
     "title": "Perguntas Frequentes",
     "items": [
       {
-        "question": "O sistema funciona offline?",
-        "answer": "Sim, o Construtivo Pós funciona offline. Você pode realizar vistorias mesmo sem internet e os dados serão sincronizados automaticamente quando houver conexão."
-      },
-      {
         "question": "Preciso instalar algo no computador?",
         "answer": "Não, o Construtivo Pós é 100% web-based. Funciona direto no navegador, sem necessidade de instalação. Também funciona perfeitamente em smartphones e tablets."
       },
@@ -413,7 +406,7 @@
       },
       {
         "question": "Quantas obras posso gerenciar simultaneamente?",
-        "answer": "Depende do plano. O plano Starter permite 1 obra, Professional permite múltiplas obras (consulte limites), e Enterprise obras ilimitadas. Cada obra tem isolamento completo de dados e configurações próprias."
+        "answer": "Oferecemos planos de 1 a 6 obras. Cada plano permite gerenciar a quantidade correspondente de obras simultaneamente, com isolamento completo de dados e configurações independentes por obra."
       },
       {
         "question": "Como os moradores registram ocorrências?",
@@ -429,15 +422,11 @@
       },
       {
         "question": "Existe limite de usuários por empresa?",
-        "answer": "Depende do plano. O plano Starter permite 1 usuário, Professional até 5 usuários, e Enterprise usuários ilimitados."
-      },
-      {
-        "question": "O que acontece com meus dados se eu cancelar?",
-        "answer": "Você pode exportar todos os seus dados a qualquer momento. Após o cancelamento, mantemos os dados por 30 dias caso queira reativar."
+        "answer": "O plano de 1 obra permite até 3 usuários. A partir do plano de 2 obras, você tem usuários ilimitados para sua equipe."
       },
       {
         "question": "Oferecem treinamento para a equipe?",
-        "answer": "Sim, oferecemos materiais de treinamento e suporte. No plano Enterprise, incluímos treinamento dedicado para a equipe."
+        "answer": "Sim, disponibilizamos recursos de aprendizado e assistência para ajudar sua equipe. Nos planos a partir de 3 obras, oferecemos treinamento personalizado e dedicado para sua equipe."
       },
       {
         "question": "Integra com outros sistemas que uso?",
@@ -446,19 +435,16 @@
       {
         "question": "Como funciona a assinatura digital?",
         "answer": "A assinatura digital funciona direto no dispositivo (tablet ou smartphone). O cliente assina na tela e o documento é salvo automaticamente."
-      },
-      {
-        "question": "Preciso de cartão de crédito para testar?",
-        "answer": "Não, o teste gratuito de 14 dias não exige cartão de crédito. Você pode experimentar todas as funcionalidades sem compromisso."
       }
     ]
   },
   "finalCTA": {
     "title": "Pronto para transformar sua gestão de pós-obra?",
     "subtitle": "Junte-se a construtoras que já estão usando o Construtivo Pós",
-    "ctaPrimary": "Começar Teste Grátis Agora",
+    "ctaPrimary": "Começar Agora",
     "ctaSecondary": "Agendar Demonstração",
-    "guarantee": "Sem compromisso • Cancelamento a qualquer momento"
+    "guarantee7Days": "Não ficou satisfeito? Cancele em até 7 dias e receba seu dinheiro de volta",
+    "noFidelity": "Sem fidelidade • Cancele quando quiser"
   },
   "footer": {
     "links": {

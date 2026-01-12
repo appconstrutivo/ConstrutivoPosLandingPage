@@ -4,6 +4,52 @@ import { useLanguage } from '@/hooks/useLanguage';
 import { getTranslations } from '@/lib/i18n';
 import { CheckCircle2 } from 'lucide-react';
 import { motion } from 'framer-motion';
+import Image from 'next/image';
+import { useState } from 'react';
+
+// Mapeamento de imagens por índice de seção conforme GUIA_IMAGENS_VIDEOS.md
+const featureImages = [
+  '/images/features/manutencoes.jpg',        // 0: Controle Completo de Manutenções
+  '/images/features/multiplas-obras.jpg',    // 1: Gestão de Múltiplas Obras
+  '/images/features/vistorias.jpg',          // 2: Vistorias Completas
+  '/images/features/links-moradores.jpg',    // 3: Links Únicos para Moradores
+  '/images/features/mobile.jpg',             // 4: Gestão Mobile-First
+];
+
+// Componente para renderizar imagem com fallback
+function FeatureImage({ src, alt, index }: { src: string; alt: string; index: number }) {
+  const [imageError, setImageError] = useState(false);
+
+  if (imageError) {
+    // Fallback visual
+    return (
+      <div className="bg-gradient-to-br from-primary/10 to-secondary/10 rounded-2xl aspect-video flex items-center justify-center border-2 border-dashed border-gray-300 shadow-lg">
+        <div className="text-center">
+          <div className="text-6xl mb-4">📸</div>
+          <p className="text-gray-500 text-sm">
+            Imagem não encontrada
+          </p>
+          <p className="text-gray-400 text-xs mt-2">
+            Adicione: {src.replace('/images/', 'public/images/')}
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="relative w-full aspect-video rounded-2xl overflow-hidden shadow-lg border border-gray-200">
+      <Image
+        src={src}
+        alt={alt}
+        fill
+        className="object-cover"
+        sizes="(max-width: 768px) 100vw, 50vw"
+        onError={() => setImageError(true)}
+      />
+    </div>
+  );
+}
 
 export default function DetailedFeatures() {
   const { language, mounted } = useLanguage();
@@ -41,16 +87,13 @@ export default function DetailedFeatures() {
                 index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'
               }`}
             >
-              {/* Image Placeholder */}
+              {/* Feature Image */}
               <div className="lg:w-1/2">
-                <div className="bg-gradient-to-br from-primary/10 to-secondary/10 rounded-2xl aspect-video flex items-center justify-center border-2 border-dashed border-gray-300 shadow-lg">
-                  <div className="text-center">
-                    <div className="text-6xl mb-4">📸</div>
-                    <p className="text-gray-500">
-                      Espaço para screenshot detalhado
-                    </p>
-                  </div>
-                </div>
+                <FeatureImage
+                  src={featureImages[index] || '/images/features/placeholder.jpg'}
+                  alt={section.title}
+                  index={index}
+                />
               </div>
 
               {/* Text Content */}

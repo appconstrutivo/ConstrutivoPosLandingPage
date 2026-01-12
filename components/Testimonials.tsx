@@ -8,24 +8,24 @@ import { motion } from 'framer-motion';
 // Dados de exemplo - substitua por dados reais quando disponíveis
 const testimonials = [
   {
-    name: 'João Silva',
+    name: 'Marcelo Guimarães',
     role: 'Gerente de Obras',
-    company: 'Construtora ABC',
-    text: 'O Construtivo Pós transformou nossa gestão de vistorias. Economizamos horas por semana e nossos clientes estão muito mais satisfeitos.',
+    company: 'Marte Engenharia',
+    text: 'O Construtivo Pós transformou nossa gestão de manutenção pós entrega da obra. Era uma loucura receber mensagens via whatsapp, e-mail e telefone.',
     rating: 5,
   },
   {
     name: 'Maria Santos',
     role: 'Coordenadora de Qualidade',
-    company: 'Incorporadora XYZ',
-    text: 'A facilidade de uso e os laudos automáticos fizeram toda a diferença. Recomendo para qualquer construtora que busca profissionalismo.',
+    company: 'Aspas Construções',
+    text: 'A facilidade de uso e os laudos automáticos fizeram toda a diferença, chega de pilhas de papel e custos com relatórios físicos. Recomendo para qualquer construtora que busca profissionalismo.',
     rating: 5,
   },
   {
     name: 'Carlos Oliveira',
     role: 'Diretor de Operações',
-    company: 'Construtora DEF',
-    text: 'Sistema completo e confiável. A equipe adorou usar no campo e os relatórios ficam prontos em minutos. Excelente investimento!',
+    company: 'Smart Engenharia',
+    text: 'Sistema completo e confiável. A equipe adorou usar o sistema, vistoria de entrega ágil, gerenciamento demanutenção organizado. Excelente investimento!',
     rating: 5,
   },
 ];

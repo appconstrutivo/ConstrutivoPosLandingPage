@@ -4,6 +4,59 @@ import { useLanguage } from '@/hooks/useLanguage';
 import { getTranslations } from '@/lib/i18n';
 import { Check, Play } from 'lucide-react';
 import { motion } from 'framer-motion';
+import Image from 'next/image';
+import { useState } from 'react';
+
+// Componente separado para lidar com erro de imagem
+function DashboardImage() {
+  const [imageError, setImageError] = useState(false);
+  
+  // Opções para especificar a imagem (prioridade):
+  // 1. URL externa direta (descomente e cole a URL da imagem)
+  // const imageSrc = 'https://sua-url-da-imagem-aqui.com/dashboard.jpg';
+  
+  // 2. URL externa via variável de ambiente
+  const externalImageUrl = process.env.NEXT_PUBLIC_HERO_IMAGE_URL;
+  
+  // 3. Imagem local na pasta public
+  const localImageSrc = '/images/hero/hero-dashboard.jpg';
+  
+  // Define qual fonte usar (prioridade: direta > env > local)
+  const imageSrc = externalImageUrl || localImageSrc;
+  
+  if (imageError) {
+    // Fallback visual caso a imagem não carregue
+    return (
+      <div className="aspect-video bg-gradient-to-br from-primary/20 to-secondary/20 rounded-lg flex items-center justify-center">
+        <div className="text-center p-4">
+          <div className="text-6xl mb-4">📊</div>
+          <p className="text-gray-500 text-sm mb-2">
+            Imagem não encontrada
+          </p>
+          <p className="text-gray-400 text-xs">
+            Adicione em: public/images/hero/hero-dashboard.jpg
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+  // Use Next.js Image para otimização automática
+  return (
+    <div className="aspect-video relative rounded-lg overflow-hidden bg-gray-100">
+      <Image
+        src={imageSrc}
+        alt="Dashboard do Construtivo Pós - Gestão completa de pós obra"
+        fill
+        priority
+        className="object-cover rounded-lg"
+        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 600px"
+        onError={() => setImageError(true)}
+        unoptimized={!!externalImageUrl} // Desabilita otimização para URLs externas
+      />
+    </div>
+  );
+}
 
 export default function Hero() {
   const { language, mounted } = useLanguage();
@@ -42,9 +95,7 @@ export default function Hero() {
             {/* CTAs */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-8">
               <a
-                href="https://app.construtivopos.com.br/criar-conta"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#pricing"
                 className="bg-primary text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-primary-dark transition-all transform hover:scale-105 shadow-lg hover:shadow-xl"
               >
                 {t.hero.ctaPrimary}
@@ -62,20 +113,12 @@ export default function Hero() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start text-sm text-gray-600">
               <div className="flex items-center gap-2">
                 <Check className="w-5 h-5 text-secondary" />
-                <span>{t.hero.trust.noCard}</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <Check className="w-5 h-5 text-secondary" />
-                <span>{t.hero.trust.support}</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <Check className="w-5 h-5 text-secondary" />
                 <span>{t.hero.trust.cancel}</span>
               </div>
             </div>
           </motion.div>
 
-          {/* Right Column - Image/Video Placeholder */}
+          {/* Right Column - Dashboard Screenshot */}
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             animate={{ opacity: 1, x: 0 }}
@@ -83,15 +126,8 @@ export default function Hero() {
             className="relative"
           >
             <div className="relative bg-white rounded-2xl shadow-2xl p-4 border border-gray-200">
-              {/* Placeholder para screenshot do dashboard */}
-              <div className="aspect-video bg-gradient-to-br from-primary/20 to-secondary/20 rounded-lg flex items-center justify-center">
-                <div className="text-center">
-                  <div className="text-6xl mb-4">📊</div>
-                  <p className="text-gray-500 text-sm">
-                    Espaço para screenshot do dashboard
-                  </p>
-                </div>
-              </div>
+              {/* Screenshot do dashboard */}
+              <DashboardImage />
               {/* Overlay decorativo */}
               <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-secondary/20 rounded-full blur-3xl -z-10" />
               <div className="absolute -top-6 -left-6 w-40 h-40 bg-primary/20 rounded-full blur-3xl -z-10" />

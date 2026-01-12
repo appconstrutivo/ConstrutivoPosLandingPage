@@ -129,9 +129,7 @@ export default function Header() {
 
             {/* CTA Button */}
             <a
-              href="https://app.construtivopos.com.br/criar-conta"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#pricing"
               className="bg-primary text-white px-6 py-2.5 rounded-lg font-medium hover:bg-primary-dark transition-colors"
             >
               {t.header.cta}
@@ -211,9 +209,7 @@ export default function Header() {
                 {t.header.nav.contact}
               </button>
               <a
-                href="https://app.construtivopos.com.br/criar-conta"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#pricing"
                 className="bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-primary-dark transition-colors text-center"
               >
                 {t.header.cta}

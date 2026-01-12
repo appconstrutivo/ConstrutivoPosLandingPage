@@ -11,7 +11,7 @@
       "about": "Acerca",
       "contact": "Contacto"
     },
-    "cta": "Prueba Gratis"
+    "cta": "Comenzar Ahora"
   },
   "hero": {
     "headline": "Gestión Completa de Post-Obra para Construcción",
@@ -211,7 +211,6 @@
     "title": "Planes que Crecen Contigo",
     "subtitle": "Elija el plan ideal para su empresa",
     "popular": "MÁS POPULAR",
-    "trial": "Prueba gratuita de 14 días",
     "contactSales": "Contactar Ventas",
     "plans": [
       {
@@ -268,10 +267,6 @@
     "title": "Preguntas Frecuentes",
     "items": [
       {
-        "question": "¿El sistema funciona sin conexión?",
-        "answer": "Sí, Construtivo Pós funciona sin conexión. Puede realizar inspecciones incluso sin internet y los datos se sincronizarán automáticamente cuando haya conexión."
-      },
-      {
         "question": "¿Necesito instalar algo en la computadora?",
         "answer": "No, Construtivo Pós es 100% web-based. Funciona directamente en el navegador, sin necesidad de instalación. También funciona perfectamente en smartphones y tablets."
       },
@@ -284,16 +279,16 @@
         "answer": "Sí, puede personalizar informes, términos de entrega de llaves y listas de verificación con logo de la empresa e información específica."
       },
       {
-        "question": "¿Existe límite de usuarios por empresa?",
-        "answer": "Depende del plan. El plan Starter permite 1 usuario, Professional hasta 5 usuarios, y Enterprise usuarios ilimitados."
+        "question": "¿Cuántas obras puedo gestionar simultáneamente?",
+        "answer": "Ofrecemos planes de 1 a 6 obras. Cada plan permite gestionar la cantidad correspondiente de obras simultáneamente, con aislamiento completo de datos y configuraciones independientes por obra."
       },
       {
-        "question": "¿Qué pasa con mis datos si cancelo?",
-        "answer": "Puede exportar todos sus datos en cualquier momento. Después de la cancelación, mantenemos los datos por 30 días por si desea reactivar."
+        "question": "¿Existe límite de usuarios por empresa?",
+        "answer": "El plan de 1 obra permite hasta 3 usuarios. A partir del plan de 2 obras, tiene usuarios ilimitados para su equipo."
       },
       {
         "question": "¿Ofrecen capacitación para el equipo?",
-        "answer": "Sí, ofrecemos materiales de capacitación y soporte. En el plan Enterprise, incluimos capacitación dedicada para el equipo."
+        "answer": "Sí, proporcionamos recursos de aprendizaje y asistencia para ayudar a su equipo. En los planes a partir de 3 obras, ofrecemos capacitación personalizada y dedicada para su equipo."
       },
       {
         "question": "¿Se integra con otros sistemas que uso?",
@@ -302,19 +297,16 @@
       {
         "question": "¿Cómo funciona la firma digital?",
         "answer": "La firma digital funciona directamente en el dispositivo (tablet o smartphone). El cliente firma en la pantalla y el documento se guarda automáticamente."
-      },
-      {
-        "question": "¿Necesito tarjeta de crédito para probar?",
-        "answer": "No, la prueba gratuita de 14 días no exige tarjeta de crédito. Puede probar todas las funcionalidades sin compromiso."
       }
     ]
   },
   "finalCTA": {
     "title": "¿Listo para transformar su gestión de post-obra?",
     "subtitle": "Únase a constructoras que ya están usando Construtivo Pós",
-    "ctaPrimary": "Comenzar Prueba Gratis Ahora",
+    "ctaPrimary": "Comenzar Ahora",
     "ctaSecondary": "Programar Demostración",
-    "guarantee": "Sin compromiso • Cancelación en cualquier momento"
+    "guarantee7Days": "¿No quedó satisfecho? Cancele en hasta 7 días y reciba su dinero de vuelta",
+    "noFidelity": "Sin compromiso • Cancele cuando quiera"
   },
   "footer": {
     "links": {

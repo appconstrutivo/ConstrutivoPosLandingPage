@@ -102,7 +102,6 @@ export default function Pricing() {
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
             {t.pricing.subtitle}
           </p>
-          <p className="text-sm text-gray-500 mt-4">{t.pricing.trial}</p>
         </motion.div>
 
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">

@@ -31,7 +31,7 @@ export default function Footer() {
               Construtivo <span className="text-secondary">Pós</span>
             </div>
             <p className="text-gray-400 mb-6 max-w-md">
-              Sistema completo de gestão de vistorias para construção civil.
+              Sistema completo para gerenciar vistorias de entrega, manutenções, ocorrências e muito mais.
               Digitalize seus processos e ganhe tempo, organização e profissionalismo.
             </p>
             <div className="flex gap-4">

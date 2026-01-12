@@ -131,7 +131,8 @@ export interface Translations {
     subtitle: string;
     ctaPrimary: string;
     ctaSecondary: string;
-    guarantee: string;
+    guarantee7Days: string;
+    noFidelity: string;
   };
   footer: {
     links: {

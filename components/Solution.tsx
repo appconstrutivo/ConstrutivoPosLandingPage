@@ -4,6 +4,54 @@ import { useLanguage } from '@/hooks/useLanguage';
 import { getTranslations } from '@/lib/i18n';
 import { CheckCircle2, ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
+import Image from 'next/image';
+import { useState } from 'react';
+
+// Mapeamento de imagens de screenshots por índice de step conforme GUIA_IMAGENS_VIDEOS.md
+// Os screenshots estão em /images/screenshots/ conforme o guia
+const solutionScreenshots = [
+  '/images/screenshots/conf-obra.jpg',          // 0: Configure suas obras e comece
+  '/images/screenshots/vistoria-detalhe.jpg',   // 1: Realize vistorias completas
+  '/images/screenshots/laudo.jpg',              // 2: Gere laudos e entregue chaves
+  '/images/screenshots/manutencao-lista.jpg',   // 3: Controle manutenções e ocorrências
+  '/images/screenshots/dashboard.jpg',          // 4: Gerencie tudo em um só lugar
+  '/images/screenshots/permissoes.jpg',         // 5: Trabalhe em equipe com permissões
+];
+
+// Componente para renderizar screenshot com fallback
+function SolutionScreenshot({ src, alt, index }: { src: string; alt: string; index: number }) {
+  const [imageError, setImageError] = useState(false);
+
+  if (imageError) {
+    // Fallback visual
+    return (
+      <div className="bg-gradient-to-br from-primary/10 to-secondary/10 rounded-xl aspect-video flex items-center justify-center border-2 border-dashed border-gray-300">
+        <div className="text-center">
+          <div className="text-4xl mb-2">📸</div>
+          <p className="text-gray-500 text-sm">
+            Imagem não encontrada
+          </p>
+          <p className="text-gray-400 text-xs mt-2">
+            Adicione: {src.replace('/images/', 'public/images/')}
+          </p>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="relative w-full aspect-video rounded-xl overflow-hidden shadow-lg border border-gray-200">
+      <Image
+        src={src}
+        alt={alt}
+        fill
+        className="object-cover"
+        sizes="(max-width: 768px) 100vw, 50vw"
+        onError={() => setImageError(true)}
+      />
+    </div>
+  );
+}
 
 export default function Solution() {
   const { language, mounted } = useLanguage();
@@ -57,16 +105,13 @@ export default function Solution() {
                   <p className="text-gray-600 leading-relaxed">{step.description}</p>
                 </div>
 
-                {/* Image Placeholder */}
+                {/* Screenshot Image */}
                 <div className="lg:w-5/12">
-                  <div className="bg-gradient-to-br from-primary/10 to-secondary/10 rounded-xl aspect-video flex items-center justify-center border-2 border-dashed border-gray-300">
-                    <div className="text-center">
-                      <div className="text-4xl mb-2">📸</div>
-                      <p className="text-gray-500 text-sm">
-                        Espaço para screenshot
-                      </p>
-                    </div>
-                  </div>
+                  <SolutionScreenshot
+                    src={solutionScreenshots[index] || '/images/screenshots/dashboard.jpg'}
+                    alt={step.title}
+                    index={index}
+                  />
                 </div>
 
                 {/* Arrow (mobile) */}

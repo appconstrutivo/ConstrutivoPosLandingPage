@@ -16,11 +16,9 @@
   "hero": {
     "headline": "Complete Post-Construction Management for Construction",
     "subheadline": "Complete system to manage delivery inspections, maintenance, occurrences and more. Digitize your processes and save time, organization and professionalism.",
-    "ctaPrimary": "Start Free",
+    "ctaPrimary": "Start Now",
     "ctaSecondary": "Watch Demo",
     "trust": {
-      "noCard": "No credit card required",
-      "support": "Portuguese support",
       "cancel": "Cancel anytime"
     }
   },
@@ -211,7 +209,6 @@
     "title": "Plans That Grow With You",
     "subtitle": "Choose the ideal plan for your company",
     "popular": "MOST POPULAR",
-    "trial": "14-day free trial",
     "contactSales": "Contact Sales",
     "plans": [
       {
@@ -268,10 +265,6 @@
     "title": "Frequently Asked Questions",
     "items": [
       {
-        "question": "Does the system work offline?",
-        "answer": "Yes, Construtivo Pós works offline. You can perform inspections even without internet and data will be automatically synchronized when there is a connection."
-      },
-      {
         "question": "Do I need to install anything on the computer?",
         "answer": "No, Construtivo Pós is 100% web-based. It works directly in the browser, no installation required. It also works perfectly on smartphones and tablets."
       },
@@ -284,16 +277,16 @@
         "answer": "Yes, you can customize reports, key delivery terms and checklists with company logo and specific information."
       },
       {
-        "question": "Is there a user limit per company?",
-        "answer": "Depends on the plan. The Starter plan allows 1 user, Professional up to 5 users, and Enterprise unlimited users."
+        "question": "How many works can I manage simultaneously?",
+        "answer": "We offer plans from 1 to 6 works. Each plan allows you to manage the corresponding number of works simultaneously, with complete data isolation and independent settings per work."
       },
       {
-        "question": "What happens to my data if I cancel?",
-        "answer": "You can export all your data at any time. After cancellation, we keep data for 30 days in case you want to reactivate."
+        "question": "Is there a user limit per company?",
+        "answer": "The 1 work plan allows up to 3 users. From the 2 works plan onwards, you have unlimited users for your team."
       },
       {
         "question": "Do you offer training for the team?",
-        "answer": "Yes, we offer training materials and support. In the Enterprise plan, we include dedicated training for the team."
+        "answer": "Yes, we provide learning resources and assistance to help your team. In plans from 3 works onwards, we offer personalized and dedicated training for your team."
       },
       {
         "question": "Does it integrate with other systems I use?",
@@ -302,19 +295,16 @@
       {
         "question": "How does digital signature work?",
         "answer": "Digital signature works directly on the device (tablet or smartphone). The client signs on the screen and the document is saved automatically."
-      },
-      {
-        "question": "Do I need a credit card to try?",
-        "answer": "No, the 14-day free trial does not require a credit card. You can try all features without commitment."
       }
     ]
   },
   "finalCTA": {
     "title": "Ready to transform your post-construction management?",
     "subtitle": "Join construction companies already using Construtivo Pós",
-    "ctaPrimary": "Start Free Trial Now",
+    "ctaPrimary": "Start Now",
     "ctaSecondary": "Schedule Demo",
-    "guarantee": "No commitment • Cancel anytime"
+    "guarantee7Days": "Not satisfied? Cancel within 7 days and get your money back",
+    "noFidelity": "No commitment • Cancel anytime"
   },
   "footer": {
     "links": {
