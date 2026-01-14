@@ -94,7 +94,7 @@ export default function Pricing() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-12"
         >
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
             {t.pricing.title}
@@ -102,6 +102,29 @@ export default function Pricing() {
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
             {t.pricing.subtitle}
           </p>
+        </motion.div>
+
+        {/* Alerta de Promoção */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.95 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.2 }}
+          className="max-w-2xl mx-auto mb-12"
+        >
+          <div className="bg-gradient-to-r from-primary/10 via-accent/10 to-primary/10 border-2 border-accent rounded-xl p-4 md:p-6 shadow-lg animate-pulse-soft">
+            <div className="text-center">
+              <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-2">
+                {t.pricing.promoAlert.title}
+              </h3>
+              <p className="text-base md:text-lg text-gray-700 mb-2 font-semibold">
+                {t.pricing.promoAlert.description}
+              </p>
+              <p className="text-sm md:text-base text-gray-600">
+                {t.pricing.promoAlert.sold} • {t.pricing.promoAlert.remaining}
+              </p>
+            </div>
+          </div>
         </motion.div>
 
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">

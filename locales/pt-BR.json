@@ -264,6 +264,12 @@
   "pricing": {
     "title": "Planos por Quantidade de Obras",
     "subtitle": "Escolha o plano ideal baseado na quantidade de obras que você gerencia",
+    "promoAlert": {
+      "title": "🔥 PROMOÇÃO ESPECIAL",
+      "description": "Valores promocionais válidos apenas para as próximas 100 compras",
+      "sold": "67 clientes já aproveitaram esta oferta",
+      "remaining": "Restam apenas 33 vagas"
+    },
     "popular": "MAIS POPULAR",
     "contactSales": "Falar com Vendas",
     "plans": [
