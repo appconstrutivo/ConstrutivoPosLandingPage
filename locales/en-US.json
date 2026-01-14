@@ -208,6 +208,12 @@
   "pricing": {
     "title": "Plans That Grow With You",
     "subtitle": "Choose the ideal plan for your company",
+    "promoAlert": {
+      "title": "🔥 SPECIAL PROMOTION",
+      "description": "Promotional prices valid only for the next 100 purchases",
+      "sold": "67 customers have already taken advantage of this offer",
+      "remaining": "Only 33 spots remaining"
+    },
     "popular": "MOST POPULAR",
     "contactSales": "Contact Sales",
     "plans": [

@@ -210,6 +210,12 @@
   "pricing": {
     "title": "Planes que Crecen Contigo",
     "subtitle": "Elija el plan ideal para su empresa",
+    "promoAlert": {
+      "title": "🔥 PROMOCIÓN ESPECIAL",
+      "description": "Precios promocionales válidos solo para las próximas 100 compras",
+      "sold": "67 clientes ya han aprovechado esta oferta",
+      "remaining": "Solo quedan 33 plazas"
+    },
     "popular": "MÁS POPULAR",
     "contactSales": "Contactar Ventas",
     "plans": [

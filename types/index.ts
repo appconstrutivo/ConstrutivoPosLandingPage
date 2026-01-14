@@ -117,6 +117,12 @@ export interface Translations {
     popular: string;
     trial: string;
     contactSales: string;
+    promoAlert: {
+      title: string;
+      description: string;
+      sold: string;
+      remaining: string;
+    };
     plans: PricingPlan[];
   };
   faq: {
