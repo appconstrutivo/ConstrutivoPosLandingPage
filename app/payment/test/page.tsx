@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Loader2, CheckCircle } from 'lucide-react';
-import { getSystemUrl } from '@/lib/cakto';
+import { getSystemUrl, getSystemUrlObra } from '@/lib/cakto';
 
 /**
  * Página de teste para simular o fluxo de pagamento sem precisar passar pela Cakto
@@ -20,14 +20,18 @@ export default function PaymentTestPage() {
     const quantidadeObras = urlParams.get('quantidade_obras') || '1';
     const email = urlParams.get('email') || 'teste@exemplo.com';
     const transactionId = urlParams.get('transaction_id') || `TEST_${Date.now()}`;
+    const product = urlParams.get('product');
+
+    const isObra = product === 'obra';
 
     // Simular processamento
     setTimeout(() => {
       setStatus('success');
 
-      // Preparar dados para redirecionamento
-      const systemUrl = getSystemUrl();
-      const redirectUrl = new URL(`${systemUrl}/criar-conta`);
+      // Redirecionar para o sistema correto: Obra -> /cadastro, Pós -> /criar-conta
+      const systemUrl = isObra ? getSystemUrlObra() : getSystemUrl();
+      const path = isObra ? '/cadastro' : '/criar-conta';
+      const redirectUrl = new URL(`${systemUrl}${path}`);
 
       // Adicionar parâmetros para criação de conta
       redirectUrl.searchParams.set('transaction_id', transactionId);
