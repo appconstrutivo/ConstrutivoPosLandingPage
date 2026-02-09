@@ -5,7 +5,9 @@ import { getTranslations } from '@/lib/i18n';
 import { Linkedin, Instagram, Youtube, Facebook, Heart } from 'lucide-react';
 import Link from 'next/link';
 
-export default function Footer() {
+type Product = 'pos' | 'obra';
+
+export default function Footer({ product = 'pos' }: { product?: Product }) {
   const { language, mounted } = useLanguage();
 
   if (!mounted) {
@@ -13,6 +15,10 @@ export default function Footer() {
   }
 
   const t = getTranslations(language);
+  const isObra = product === 'obra';
+  const productDesc = isObra
+    ? (t.obra?.meta?.description ?? 'Sistema completo em nuvem para gestão e controle de obras. Orçamento SINAPI, medições, compras e dashboard em tempo real.')
+    : 'Sistema completo para gerenciar vistorias de entrega, manutenções, ocorrências e muito mais. Digitalize seus processos e ganhe tempo, organização e profissionalismo.';
 
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
@@ -28,11 +34,14 @@ export default function Footer() {
           {/* Logo and Description */}
           <div className="lg:col-span-2">
             <div className="text-2xl font-bold text-white mb-4">
-              Construtivo <span className="text-secondary">Pós</span>
+              {isObra ? (
+                <>Construtivo <span className="text-accent">Obra</span></>
+              ) : (
+                <>Construtivo <span className="text-secondary">Pós</span></>
+              )}
             </div>
             <p className="text-gray-400 mb-6 max-w-md">
-              Sistema completo para gerenciar vistorias de entrega, manutenções, ocorrências e muito mais.
-              Digitalize seus processos e ganhe tempo, organização e profissionalismo.
+              {productDesc}
             </p>
             <div className="flex gap-4">
               <a

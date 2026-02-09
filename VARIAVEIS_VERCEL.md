@@ -10,7 +10,7 @@ NEXT_PUBLIC_SYSTEM_URL=https://construtivopos.vercel.app
 NEXT_PUBLIC_LANDING_URL=https://serconstrutivo.vercel.app
 ```
 
-### URLs de Checkout da Cakto
+### URLs de Checkout da Cakto (Construtivo Pós)
 ```
 NEXT_PUBLIC_CAKTO_CHECKOUT_1_OBRA=https://pay.cakto.com.br/q2x4si4_708648
 NEXT_PUBLIC_CAKTO_CHECKOUT_2_OBRAS=https://pay.cakto.com.br/zxhvhpx
@@ -18,6 +18,18 @@ NEXT_PUBLIC_CAKTO_CHECKOUT_3_OBRAS=https://pay.cakto.com.br/3m9pb5b
 NEXT_PUBLIC_CAKTO_CHECKOUT_4_OBRAS=https://pay.cakto.com.br/cjad9om
 NEXT_PUBLIC_CAKTO_CHECKOUT_5_OBRAS=https://pay.cakto.com.br/34fprra
 NEXT_PUBLIC_CAKTO_CHECKOUT_6_OBRAS=https://pay.cakto.com.br/gosdsae
+```
+
+### Construtivo Obra
+```
+NEXT_PUBLIC_SYSTEM_URL_OBRA=https://construtivoobra.vercel.app
+NEXT_PUBLIC_CAKTO_OBRA_CHECKOUT_1=https://pay.cakto.com.br/6b5fjkv_760452
+NEXT_PUBLIC_CAKTO_OBRA_CHECKOUT_2=https://pay.cakto.com.br/yek2w58
+NEXT_PUBLIC_CAKTO_OBRA_CHECKOUT_3=https://pay.cakto.com.br/388chog
+NEXT_PUBLIC_CAKTO_OBRA_CHECKOUT_4=https://pay.cakto.com.br/itgp98p
+NEXT_PUBLIC_CAKTO_OBRA_CHECKOUT_5=https://pay.cakto.com.br/4veazry
+NEXT_PUBLIC_CAKTO_OBRA_CHECKOUT_10=https://pay.cakto.com.br/wv86c7o
+NEXT_PUBLIC_CAKTO_OBRA_CHECKOUT_15=https://pay.cakto.com.br/tn53yeb
 ```
 
 ## 📝 Passo a Passo na Vercel

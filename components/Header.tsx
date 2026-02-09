@@ -13,7 +13,9 @@ const languages: { code: Language; label: string; flag: string }[] = [
   { code: 'es-ES', label: 'Español', flag: '🇪🇸' },
 ];
 
-export default function Header() {
+type Product = 'pos' | 'obra';
+
+export default function Header({ product = 'pos' }: { product?: Product }) {
   const { language, changeLanguage, mounted } = useLanguage();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isLangMenuOpen, setIsLangMenuOpen] = useState(false);
@@ -32,6 +34,10 @@ export default function Header() {
   }
 
   const t = getTranslations(language);
+  const isObra = product === 'obra';
+  const nav = isObra && t.obra?.header ? t.obra.header.nav : t.header.nav;
+  const cta = isObra && t.obra?.header ? t.obra.header.cta : t.header.cta;
+  const homeHref = product === 'obra' ? '/obra' : '/pos';
 
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
@@ -57,37 +63,40 @@ export default function Header() {
       <nav className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2">
+          <Link href={homeHref} className="flex items-center space-x-2">
             <div className="text-2xl font-bold text-primary">
-              Construtivo <span className="text-secondary">Pós</span>
+              Construtivo {product === 'obra' ? <span className="text-accent">Obra</span> : <span className="text-secondary">Pós</span>}
             </div>
           </Link>
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center space-x-8">
+            <Link href="/" className="text-gray-700 hover:text-primary transition-colors">
+              {nav.home}
+            </Link>
             <button
               onClick={() => scrollToSection('features')}
               className="text-gray-700 hover:text-primary transition-colors"
             >
-              {t.header.nav.features}
+              {nav.features}
             </button>
             <button
               onClick={() => scrollToSection('pricing')}
               className="text-gray-700 hover:text-primary transition-colors"
             >
-              {t.header.nav.pricing}
+              {nav.pricing}
             </button>
             <button
               onClick={() => scrollToSection('about')}
               className="text-gray-700 hover:text-primary transition-colors"
             >
-              {t.header.nav.about}
+              {nav.about}
             </button>
             <button
               onClick={() => scrollToSection('contact')}
               className="text-gray-700 hover:text-primary transition-colors"
             >
-              {t.header.nav.contact}
+              {nav.contact}
             </button>
 
             {/* Language Selector */}
@@ -132,7 +141,7 @@ export default function Header() {
               href="#pricing"
               className="bg-primary text-white px-6 py-2.5 rounded-lg font-medium hover:bg-primary-dark transition-colors"
             >
-              {t.header.cta}
+              {cta}
             </a>
           </div>
 
@@ -184,35 +193,38 @@ export default function Header() {
         {isMenuOpen && (
           <div className="lg:hidden py-4 border-t">
             <div className="flex flex-col space-y-4">
+              <Link href="/" className="text-left text-gray-700 hover:text-primary transition-colors py-2">
+                {nav.home}
+              </Link>
               <button
                 onClick={() => scrollToSection('features')}
                 className="text-left text-gray-700 hover:text-primary transition-colors py-2"
               >
-                {t.header.nav.features}
+                {nav.features}
               </button>
               <button
                 onClick={() => scrollToSection('pricing')}
                 className="text-left text-gray-700 hover:text-primary transition-colors py-2"
               >
-                {t.header.nav.pricing}
+                {nav.pricing}
               </button>
               <button
                 onClick={() => scrollToSection('about')}
                 className="text-left text-gray-700 hover:text-primary transition-colors py-2"
               >
-                {t.header.nav.about}
+                {nav.about}
               </button>
               <button
                 onClick={() => scrollToSection('contact')}
                 className="text-left text-gray-700 hover:text-primary transition-colors py-2"
               >
-                {t.header.nav.contact}
+                {nav.contact}
               </button>
               <a
                 href="#pricing"
                 className="bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-primary-dark transition-colors text-center"
               >
-                {t.header.cta}
+                {cta}
               </a>
             </div>
           </div>

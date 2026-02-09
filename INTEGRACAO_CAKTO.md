@@ -1,6 +1,6 @@
 # Integração com Cakto - Guia de Configuração
 
-Este documento explica como configurar a integração com a plataforma de pagamento Cakto na landing page do Construtivo Pós.
+Este documento explica como configurar a integração com a plataforma de pagamento Cakto na landing page (Construtivo Pós e Construtivo Obra).
 
 ## 📋 Visão Geral
 
@@ -38,6 +38,19 @@ NEXT_PUBLIC_CAKTO_CHECKOUT_3_OBRAS=https://cakto.com.br/checkout/produto/SEU_ID_
 NEXT_PUBLIC_CAKTO_CHECKOUT_4_OBRAS=https://cakto.com.br/checkout/produto/SEU_ID_AQUI
 NEXT_PUBLIC_CAKTO_CHECKOUT_5_OBRAS=https://cakto.com.br/checkout/produto/SEU_ID_AQUI
 NEXT_PUBLIC_CAKTO_CHECKOUT_6_OBRAS=https://cakto.com.br/checkout/produto/SEU_ID_AQUI
+
+# --- Construtivo Obra ---
+# URL do sistema Construtivo Obra (redirecionamento após pagamento)
+NEXT_PUBLIC_SYSTEM_URL_OBRA=https://construtivoobra.vercel.app
+
+# URLs de Checkout da Cakto - Construtivo Obra (quantidades: 1, 2, 3, 4, 5, 10, 15 obras)
+NEXT_PUBLIC_CAKTO_OBRA_CHECKOUT_1=https://pay.cakto.com.br/SEU_LINK_1_OBRA
+NEXT_PUBLIC_CAKTO_OBRA_CHECKOUT_2=https://pay.cakto.com.br/SEU_LINK_2_OBRAS
+NEXT_PUBLIC_CAKTO_OBRA_CHECKOUT_3=https://pay.cakto.com.br/SEU_LINK_3_OBRAS
+NEXT_PUBLIC_CAKTO_OBRA_CHECKOUT_4=https://pay.cakto.com.br/SEU_LINK_4_OBRAS
+NEXT_PUBLIC_CAKTO_OBRA_CHECKOUT_5=https://pay.cakto.com.br/SEU_LINK_5_OBRAS
+NEXT_PUBLIC_CAKTO_OBRA_CHECKOUT_10=https://pay.cakto.com.br/SEU_LINK_10_OBRAS
+NEXT_PUBLIC_CAKTO_OBRA_CHECKOUT_15=https://pay.cakto.com.br/SEU_LINK_15_OBRAS
 ```
 
 ### 2. Configurar produtos na Cakto
@@ -103,11 +116,15 @@ O sistema principal (`http://localhost:3006`) deve estar preparado para receber 
 - `quantidade_obras`: Quantidade de obras do plano
 - `email`: Email do cliente (se disponível)
 
-### Exemplo de URL de redirecionamento:
+### Exemplo de URL de redirecionamento (Pós):
 
 ```
 http://localhost:3006/signup?transaction_id=abc123&plan_id=one-works&quantidade_obras=1&email=cliente@email.com
 ```
+
+### Construtivo Obra
+
+Após o pagamento, o usuário é redirecionado para **Construtivo Obra** em `NEXT_PUBLIC_SYSTEM_URL_OBRA` na rota `/cadastro`, com os mesmos parâmetros (`transaction_id`, `plan_id` no formato `obra-1` … `obra-15`, `quantidade_obras`, `email`). A página de sucesso identifica o produto pelo valor `cakto_product=obra` gravado no localStorage antes do checkout.
 
 O sistema principal deve:
 1. Validar os dados recebidos

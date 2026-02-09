@@ -343,6 +343,122 @@
     "copyright": "© 2024 Construtivo Pós. Todos los derechos reservados.",
     "madeWith": "Hecho con",
     "in": "en Brasil"
+  },
+  "hub": {
+    "tagline": "La solución adecuada para cada momento de tu negocio",
+    "obra": {
+      "title": "Construtivo Obra",
+      "summary": "Sistema de gestión y control de obras: presupuesto SINAPI, mediciones, compras, cuentas por pagar/cobrar, panel en tiempo real y múltiples obras en un solo lugar.",
+      "cta": "Conocer Construtivo Obra"
+    },
+    "pos": {
+      "title": "Construtivo Pós",
+      "summary": "Gestión completa de post-obra: inspecciones de entrega, mantenimiento, ocurrencias, informes PDF y firma digital. Digitalice y profesionalice su post-obra.",
+      "cta": "Conocer Construtivo Pós"
+    }
+  },
+  "obra": {
+    "meta": {
+      "title": "Construtivo Obra - Gestión y Control de Obras | Construcción Civil",
+      "description": "Sistema completo en la nube para constructoras e ingenieros: presupuesto SINAPI, mediciones, compras, flujo de caja y panel en tiempo real. Multitenant, seguro y moderno."
+    },
+    "header": {
+      "nav": { "home": "Inicio", "features": "Funcionalidades", "pricing": "Precios", "about": "Acerca", "contact": "Contacto" },
+      "cta": "Comenzar ahora"
+    },
+    "hero": {
+      "headline": "Gestión completa de obras en la palma de la mano",
+      "subheadline": "Sistema en la nube para constructoras e ingenieros gestionar múltiples obras. Presupuesto SINAPI, mediciones, compras, cuentas por pagar y cobrar, panel en tiempo real.",
+      "ctaPrimary": "Comenzar ahora",
+      "ctaSecondary": "Ver demostración",
+      "trust": { "cancel": "Cancele cuando quiera" }
+    },
+    "benefits": {
+      "title": "Por qué elegir Construtivo Obra",
+      "items": [
+        { "title": "Base SINAPI oficial", "description": "Composiciones e insumos por UF (CAIXA), presupuesto y BDI configurable con exportación PDF profesional." },
+        { "title": "Múltiples obras centralizadas", "description": "Gestione varias obras con aislamiento total de datos y panel por obra." },
+        { "title": "Panel en tiempo real", "description": "Ingresos vs gastos, evolución de la obra, mediciones, centros de costo y previsión de desembolso." },
+        { "title": "Control financiero y operativo", "description": "Mediciones, órdenes de compra, cuentas por pagar/cobrar y flujo de caja por obra." }
+      ]
+    },
+    "features": {
+      "title": "Funcionalidades que su obra necesita",
+      "subtitle": "Del presupuesto al cierre: todo integrado",
+      "items": [
+        { "title": "Panel y evolución de la obra", "description": "Ingresos vs gastos por mes, costos por centro de costo, avance de mediciones y actividad reciente." },
+        { "title": "Presupuesto SINAPI", "description": "Base CAIXA por UF, composiciones detalladas, BDI configurable y exportación en PDF." },
+        { "title": "Mediciones y contratos", "description": "Registro y aprobación de mediciones, parcelas, previsión de desembolso y PDF de medición y contratos." },
+        { "title": "Compras y proveedores", "description": "Órdenes de compra, parcelas, integración con cuentas por pagar y gestión de proveedores." },
+        { "title": "Cuentas por pagar y cobrar", "description": "Flujo de caja por obra y previsión de desembolso y cobro." },
+        { "title": "IA e informes", "description": "Inteligencia artificial para presupuesto y cronograma (plan Completo) e informes configurables en PDF." }
+      ]
+    },
+    "pricing": {
+      "title": "Planes que caben en su negocio",
+      "subtitle": "Elija la cantidad de obras.",
+      "popular": "MÁS POPULAR",
+      "trial": "15 días gratis",
+      "contactSales": "Hablar con ventas",
+      "period": "/mes",
+      "quantityLabel": "Seleccione el plan",
+      "optionLabelPrefix": "Construtivo Obra - ",
+      "highlightBadge": "Mejor relación calidad-precio",
+      "optionHighlightLabel": "Ventaja",
+      "planOptions": [
+        { "quantity": 1, "price": 89.9 },
+        { "quantity": 2, "price": 101.8 },
+        { "quantity": 3, "price": 113.7 },
+        { "quantity": 4, "price": 125.6 },
+        { "quantity": 5, "price": 137.5 },
+        { "quantity": 10, "price": 161.3, "highlight": true },
+        { "quantity": 15, "price": 197, "highlight": true }
+      ],
+      "quantityUnitOne": "obra",
+      "quantityUnitMany": "obras",
+      "planNamePersonalized": "Personalized",
+      "descriptionSingle": "Esencial para el control de una obra",
+      "descriptionMultiple": "Ideal para el control de múltiples obras",
+      "plans": [
+        {
+          "id": "obra-start",
+          "name": "Start",
+          "price": "R$ 89,90",
+          "period": "/mes",
+          "description": "Esencial para el control de una obra",
+          "features": [
+            "Registro de ítems",
+            "Informes en PDF",
+            "Interfaz moderna",
+            "Control de mediciones",
+            "Panel básico",
+            "Previsión de desembolso",
+            "Presupuesto con SINAPI",
+            "Base SINAPI con selección por estado",
+            "Ocultar valor presupuestado/venta",
+            "IA para presupuesto"
+          ],
+          "cta": "Suscribirse ahora"
+        }
+      ]
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "items": [
+        { "question": "¿Construtivo Obra usa la base SINAPI oficial?", "answer": "Sí. Utilizamos la base SINAPI (CAIXA) con composiciones e insumos por UF para presupuesto y mediciones." },
+        { "question": "¿Puedo gestionar más de una obra?", "answer": "Sí. En los planes Pro y Completo gestiona múltiples obras con aislamiento total de datos." },
+        { "question": "¿Cómo funciona el período de prueba?", "answer": "15 días gratis para probar todas las funcionalidades del plan elegido, sin compromiso." },
+        { "question": "¿Los informes se exportan en PDF?", "answer": "Sí. Presupuesto, mediciones, contratos e informes pueden exportarse en PDF profesional." }
+      ]
+    },
+    "finalCTA": {
+      "title": "¿Listo para controlar su obra de verdad?",
+      "subtitle": "Únase a constructoras e ingenieros que ya usan Construtivo Obra",
+      "ctaPrimary": "Comenzar ahora",
+      "ctaSecondary": "Agendar demostración",
+      "guarantee7Days": "Cancele cuando quiera.",
+      "noFidelity": "Sin fidelidad"
+    }
   }
 }
 

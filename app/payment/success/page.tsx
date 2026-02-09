@@ -3,7 +3,7 @@
 import { useEffect, useState, Suspense } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { Loader2, CheckCircle, XCircle } from 'lucide-react';
-import { getSystemUrl } from '@/lib/cakto';
+import { getSystemUrl, getSystemUrlObra } from '@/lib/cakto';
 
 function PaymentSuccessContent() {
   const searchParams = useSearchParams();
@@ -22,16 +22,19 @@ function PaymentSuccessContent() {
     const statusParam = searchParams.get('status');
 
     // Recuperar informações do plano do localStorage (salvas antes do redirecionamento)
-    // Usar try/catch para evitar erros se localStorage não estiver disponível
     let planId: string | null = null;
     let quantidadeObras: string | null = null;
-    
+    let product: string | null = null;
+
     try {
       planId = localStorage.getItem('cakto_plan_id');
       quantidadeObras = localStorage.getItem('cakto_quantidade_obras');
+      product = localStorage.getItem('cakto_product');
     } catch (e) {
       console.warn('Erro ao acessar localStorage:', e);
     }
+
+    const isObra = product === 'obra';
 
     // IMPORTANTE: Se o usuário chegou nesta página, significa que a Cakto redirecionou após pagamento
     // A Cakto só redireciona para a URL configurada se o pagamento foi aprovado
@@ -49,70 +52,64 @@ function PaymentSuccessContent() {
     // Se temos informações do plano (do localStorage)
     if (planId && quantidadeObras) {
       setStatus('success');
-      
-      // Preparar dados para redirecionamento
-      const systemUrl = getSystemUrl();
-      const redirectUrl = new URL(`${systemUrl}/criar-conta`);
-      
-      // Adicionar parâmetros para criação de conta
+
+      const systemUrl = isObra ? getSystemUrlObra() : getSystemUrl();
+      const path = isObra ? '/cadastro' : '/criar-conta';
+      const redirectUrl = new URL(`${systemUrl}${path}`);
+
       if (transactionId) redirectUrl.searchParams.set('transaction_id', transactionId);
       redirectUrl.searchParams.set('plan_id', planId);
       redirectUrl.searchParams.set('quantidade_obras', quantidadeObras);
       if (email) redirectUrl.searchParams.set('email', email);
-      
-      // Limpar localStorage após usar os dados
+
       try {
         localStorage.removeItem('cakto_plan_id');
         localStorage.removeItem('cakto_quantidade_obras');
+        localStorage.removeItem('cakto_product');
       } catch (e) {
         console.warn('Erro ao limpar localStorage:', e);
       }
-      
-      // Redirecionar após 2 segundos para dar feedback visual
+
       setTimeout(() => {
         window.location.href = redirectUrl.toString();
       }, 2000);
     } else if (isApproved) {
-      // Pagamento aprovado mas sem informações do plano no localStorage
-      // Ainda assim redirecionamos, mas sem os parâmetros do plano
-      // O sistema principal pode identificar o plano pela URL de checkout usada
       setStatus('success');
-      
-      const systemUrl = getSystemUrl();
-      const redirectUrl = new URL(`${systemUrl}/signup`);
-      
+      const systemUrl = isObra ? getSystemUrlObra() : getSystemUrl();
+      const path = isObra ? '/cadastro' : '/signup';
+      const redirectUrl = new URL(`${systemUrl}${path}`);
+
       if (transactionId) redirectUrl.searchParams.set('transaction_id', transactionId);
       if (email) redirectUrl.searchParams.set('email', email);
-      
-      // Limpar localStorage
+
       try {
         localStorage.removeItem('cakto_plan_id');
         localStorage.removeItem('cakto_quantidade_obras');
+        localStorage.removeItem('cakto_product');
       } catch (e) {
         console.warn('Erro ao limpar localStorage:', e);
       }
-      
+
       setTimeout(() => {
         window.location.href = redirectUrl.toString();
       }, 2000);
     } else {
-      // Caso raro: chegou aqui mas não conseguimos validar
-      // Mesmo assim, redirecionamos para o sistema principal
       setStatus('success');
-      
-      const systemUrl = getSystemUrl();
-      const redirectUrl = new URL(`${systemUrl}/signup`);
-      
+      const systemUrl = isObra ? getSystemUrlObra() : getSystemUrl();
+      const path = isObra ? '/cadastro' : '/signup';
+      const redirectUrl = new URL(`${systemUrl}${path}`);
+
       if (transactionId) redirectUrl.searchParams.set('transaction_id', transactionId);
       if (email) redirectUrl.searchParams.set('email', email);
-      
+
       try {
         localStorage.removeItem('cakto_plan_id');
         localStorage.removeItem('cakto_quantidade_obras');
+        localStorage.removeItem('cakto_product');
       } catch (e) {
         console.warn('Erro ao limpar localStorage:', e);
       }
-      
+
       setTimeout(() => {
         window.location.href = redirectUrl.toString();
       }, 2000);

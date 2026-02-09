@@ -30,6 +30,72 @@ export interface Feature {
   image?: string;
 }
 
+export interface HubTranslations {
+  tagline: string;
+  obra: { title: string; summary: string; cta: string };
+  pos: { title: string; summary: string; cta: string };
+}
+
+export interface ObraTranslations {
+  meta: { title: string; description: string };
+  header: {
+    nav: { home: string; features: string; pricing: string; about: string; contact: string };
+    cta: string;
+  };
+  hero: {
+    headline: string;
+    subheadline: string;
+    ctaPrimary: string;
+    ctaSecondary: string;
+    trust: { cancel: string };
+  };
+  benefits: {
+    title: string;
+    items: Array<{ title: string; description: string }>;
+  };
+  features: {
+    title: string;
+    subtitle: string;
+    items: Array<{ title: string; description: string }>;
+  };
+  pricing: {
+    title: string;
+    subtitle: string;
+    popular: string;
+    trial: string;
+    contactSales: string;
+    plans: PricingPlan[];
+    /** Modelo dinâmico: preço base (1 obra) + valor por obra adicional. Se definido, a seção usa seletor de quantidade em vez de múltiplos cards. */
+    basePrice?: number;
+    pricePerObra?: number;
+    maxObras?: number;
+    /** Lista fixa de planos (ex.: 1, 2, 3, 4, 5, 10, 15 obras). Quando definido, substitui o seletor numérico contínuo. */
+    planOptions?: Array<{ quantity: number; price: number; highlight?: boolean }>;
+    /** Texto do badge para planos em destaque (ex.: 10 e 15 obras com preço especial). */
+    highlightBadge?: string;
+    /** Texto ao lado da opção no select para planos em destaque (ex.: "Vantagem"). */
+    optionHighlightLabel?: string;
+    /** Prefixo do rótulo no select (ex.: "Construtivo Obra - "). */
+    optionLabelPrefix?: string;
+    quantityLabel?: string;
+    quantityUnitOne?: string;
+    quantityUnitMany?: string;
+    planNamePersonalized?: string;
+    descriptionSingle?: string;
+    descriptionMultiple?: string;
+    period?: string;
+  };
+  faq: { title: string; items: Array<{ question: string; answer: string }> };
+  finalCTA: {
+    title: string;
+    subtitle: string;
+    ctaPrimary: string;
+    ctaSecondary: string;
+    guarantee7Days: string;
+    noFidelity: string;
+  };
+}
+
 export interface Translations {
   meta: {
     title: string;
@@ -170,5 +236,7 @@ export interface Translations {
     madeWith: string;
     in: string;
   };
+  hub?: HubTranslations;
+  obra?: ObraTranslations;
 }
 
