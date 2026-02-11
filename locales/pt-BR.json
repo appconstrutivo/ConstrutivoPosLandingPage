@@ -511,6 +511,27 @@
       "ctaSecondary": "Ver demonstração",
       "trust": { "cancel": "Cancele quando quiser" }
     },
+    "screenshots": {
+      "title": "O sistema em ação",
+      "subtitle": "Controle financeiro, medições e orçamento em um só lugar.",
+      "items": {
+        "medicoes": {
+          "title": "Boletins de medição",
+          "description": "Todos os pagamentos em um só lugar padronizado. A construtora lança e acompanha medições por contrato e fornecedor.",
+          "alt": "Tela de boletins de medição do Construtivo Obra"
+        },
+        "relatorio": {
+          "title": "Relatórios e saúde financeira",
+          "description": "Contas pagas x contas recebidas por período. Acompanhe a saúde financeira da obra com relatórios configuráveis e exportação em PDF.",
+          "alt": "Relatório contas pagas x recebidas do Construtivo Obra"
+        },
+        "orcamento": {
+          "title": "Orçamento SINAPI",
+          "description": "Orçamentos com valores oficiais SINAPI (CAIXA). Os preços podem ser editados conforme o mercado.",
+          "alt": "Orçamento de obra com base SINAPI no Construtivo Obra"
+        }
+      }
+    },
     "benefits": {
       "title": "Por que escolher o Construtivo Obra",
       "items": [

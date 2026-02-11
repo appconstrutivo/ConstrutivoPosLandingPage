@@ -371,6 +371,27 @@
       "ctaSecondary": "Watch demo",
       "trust": { "cancel": "Cancel anytime" }
     },
+    "screenshots": {
+      "title": "The system in action",
+      "subtitle": "Financial control, measurements and budget in one place.",
+      "items": {
+        "medicoes": {
+          "title": "Measurement reports",
+          "description": "All payments in one standardized place. The contractor logs and tracks measurements by contract and supplier.",
+          "alt": "Construtivo Obra measurement reports screen"
+        },
+        "relatorio": {
+          "title": "Reports and financial health",
+          "description": "Paid vs received by period. Track project financial health with configurable reports and PDF export.",
+          "alt": "Construtivo Obra paid vs received report"
+        },
+        "orcamento": {
+          "title": "SINAPI budget",
+          "description": "Budgets with official SINAPI (CAIXA) values. Prices can be edited to match the market.",
+          "alt": "SINAPI-based construction budget in Construtivo Obra"
+        }
+      }
+    },
     "benefits": {
       "title": "Why choose Construtivo Obra",
       "items": [

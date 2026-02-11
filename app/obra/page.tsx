@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import HeroObra from '@/components/obra/HeroObra';
+import ScreenshotsObra from '@/components/obra/ScreenshotsObra';
 import BenefitsObra from '@/components/obra/BenefitsObra';
 import FeaturesObra from '@/components/obra/FeaturesObra';
 import PricingObra from '@/components/obra/PricingObra';
@@ -13,6 +14,7 @@ export default function ObraPage() {
       <Header product="obra" />
       <main>
         <HeroObra />
+        <ScreenshotsObra />
         <BenefitsObra />
         <FeaturesObra />
         <PricingObra />
