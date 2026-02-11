@@ -86,6 +86,11 @@ export interface ObraTranslations {
     period?: string;
   };
   faq: { title: string; items: Array<{ question: string; answer: string }> };
+  screenshots?: {
+    title: string;
+    subtitle?: string;
+    items: Record<string, { title: string; description: string; alt: string }>;
+  };
   finalCTA: {
     title: string;
     subtitle: string;
@@ -117,8 +122,8 @@ export interface Translations {
     ctaPrimary: string;
     ctaSecondary: string;
     trust: {
-      noCard: string;
-      support: string;
+      noCard?: string;
+      support?: string;
       cancel: string;
     };
   };

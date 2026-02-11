@@ -4,9 +4,9 @@ import enUS from '@/locales/en-US.json';
 import esES from '@/locales/es-ES.json';
 
 const translations: Record<Language, Translations> = {
-  'pt-BR': ptBR as Translations,
-  'en-US': enUS as Translations,
-  'es-ES': esES as Translations,
+  'pt-BR': ptBR as unknown as Translations,
+  'en-US': enUS as unknown as Translations,
+  'es-ES': esES as unknown as Translations,
 };
 
 export function getTranslations(lang: Language = 'pt-BR'): Translations {
